@@ -2,7 +2,7 @@ from data_structures.trees.binaryTree.tree_node import TreeNode
 from data_structures.trees.binaryTree import sample_trees
 
 
-def preorder_iterative_traversal(node: TreeNode | None) -> list | None:
+def preorder_iterative_traversal(node: TreeNode | None) -> list[int] | None:
     res = []
     if not node:
         return
