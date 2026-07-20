@@ -1,4 +1,4 @@
-from .tree_node import TreeNode
+from data_structures.trees.binaryTree.tree_node import TreeNode
 
 
 def balanced_tree():
